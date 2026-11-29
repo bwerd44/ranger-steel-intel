@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T13:13:04.136879+00:00",
+  "updated_at": "2026-11-29T13:13:13.406136+00:00",
   "briefing": {
     "title": "Morning Market Briefing",
-    "generated_at": "2026-11-28T13:13:04.136879+00:00",
+    "generated_at": "2026-11-29T13:13:13.406136+00:00",
     "method": "Rules-based synthesis of dated primary-source evidence. No AI service. RSS headlines are excluded from factual briefing claims.",
     "sections": [
       {
@@ -141,7 +141,7 @@
           "demand": "SSAB describes the North American plate market as strong in Q3 2026. Its commentary does not quantify present demand by consuming industry.",
           "domestic": "SSAB assesses North American distributor inventories as somewhat low for the reported quarter. This is an inventory assessment, not a published mill allocation or delivery schedule."
         },
-        "retrieved_at": "2026-11-28T13:13:04.136879+00:00",
+        "retrieved_at": "2026-11-29T13:13:13.406136+00:00",
         "access": "Retrieved from primary source this collection"
       },
       {
@@ -156,7 +156,7 @@
         "observations": {
           "imports": "AISI’s 2026-11-25 release reports total steel imports down 6.7% and finished steel imports down 10.3% year to date versus 2025, using preliminary Census data through October 2026. These totals cover all steel products and all origins, not plate alone."
         },
-        "retrieved_at": "2026-11-28T13:13:04.136879+00:00",
+        "retrieved_at": "2026-11-29T13:13:13.406136+00:00",
         "access": "Retrieved from primary source this collection"
       },
       {
@@ -171,12 +171,22 @@
         "observations": {
           "domestic": "AISI estimates U.S. raw steel output at 1,928,000 net tons and capacity utilization at 83.5% for the week ending 2026-11-21. These figures cover all raw steel and do not measure discrete plate availability."
         },
-        "retrieved_at": "2026-11-28T13:13:04.136879+00:00",
+        "retrieved_at": "2026-11-29T13:13:13.406136+00:00",
         "access": "Retrieved from primary source this collection"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Steel Supports Market To 2035: Infrastructure Modernization Drives Forward Growth - News and Statistics - IndexBox",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXpFREtwdDRsWWJLZ3liRklZN3VpbEx5S05BX2FDekdhUU5FRUNrT3M1M2FEOVFBRUh3ZWtES1pPZzhfdHVSYm5PSUQtWW51OEJHTHlDWFB0RWQtWUk5WlFQc1BUbnJ3d1VGQWg5ZWtnRVJzcG9MdWQ3enJkYm1xZEdfMFZGUFZIQnFMN2s3UDgzN2VaaXdscG8tbTloWFEya0VvZGVjNTVrSENnTEJCX0psUTJwUTZxSkdUNEln?oc=5",
+      "publisher": "IndexBox",
+      "topic": "All Other Steel News",
+      "verification": "Headline only; underlying article not independently verified.",
+      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
+      "category": "All Other Steel News"
+    },
     {
       "title": "Rising Mill Offers and Limited Import Competition Reinforce US Steel Plate Price Momentum - ChemAnalyst",
       "date": "2026-11-27",
@@ -188,6 +198,16 @@
       "category": "Import News"
     },
     {
+      "title": "Corrugated Plate Interceptors Market in France: Size, Trends and Forecast to 2035 - IndexBox",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXBxcG9TdDBTb0VqWWRrSWV0clJsVk55NkRVUHNvMWpDb2JYUVRQREo2TlFUd3ZpNkVKSC1EZF9QYjI4S29CeENOdW5NTGdVaFU4OEtxeWE2blMzTXV1Q3I5R3ZQOXM4WjVUallXdFNUTnh1TDZ4RzkyT2QzNklhYXFna3ltV052OFVnWXgwNURLbmpEM1U2RVctR1huc19TZkVubm1wUW5YRzB4TTlfdTVETlhJaDJ6?oc=5",
+      "publisher": "IndexBox",
+      "topic": "All Other Steel News",
+      "verification": "Headline only; underlying article not independently verified.",
+      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
+      "category": "All Other Steel News"
+    },
+    {
       "title": "US proposes 25% tariff on Indian goods under Section 301, keeps aluminium and steel duties separate - AL Circle",
       "date": "2026-11-26",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNTFXVnVaQ181dlo1UFpiVEpXRmVhQVBpbWtqTzVIOXlPa1gyZzJiUU55cXNocVF2RjdYZ2pzTHZ6djJ3NkF2OWxMVmM0ME5XbEdzdzROME1PS2JmVGRXUDU1UEFPRDVWcmNsWW0zSS1nMU5aTGVtZlJtbTVBNnlMTmhiOXZDVHo3NDJCenY3M0pEQ09yd09obGhPblJkR3lyVjVHMUZXY0F4NHp2UE1kN3JjSXdJSnRfSEZwdEYwWURscFY4eGdPWF9vNjhQRjQ?oc=5",
@@ -196,16 +216,6 @@
       "verification": "Headline only; underlying article not independently verified.",
       "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
       "category": "Import News"
-    },
-    {
-      "title": "NUE vs. STLD: Which US Steel Giant Deserves a Spot in Your Portfolio? - The Globe and Mail",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb1p5X2JHQTBHU3RIM3RkeXZRRHVCcHd1YkxxOWp2c1FCRkZDdUlRcmJIWG9xX0o2dUFFbFNEZ3dXbHRIZEJNTXFLMWR5QUYxN1RDa2FManhTUkRSdnh6Wmg2Tkc4TXBJallMVDY5dGQ1Z3RnaXJ5Z1JjMjhXeWV6R2tETVN3WnlaR2JsVkYzVFN5Zy11NzB2UFBQRWI5MUMxbVBDalNtbExpdE9ZR3FPbHU1d2sxR0VuX0ZPWHV3YVo2clhjUHV1ektTdGlpR3FLWk1zWVAwcUItUDMzSElFZTE4VjN1R3M?oc=5",
-      "publisher": "The Globe and Mail",
-      "topic": "All Other Steel News",
-      "verification": "Headline only; underlying article not independently verified.",
-      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
-      "category": "All Other Steel News"
     },
     {
       "title": "Stainless Steel Weld Wire Market To 2035: Battery Casings and Precision Feeding Drive Growth - News and Statistics - IndexBox",
@@ -248,16 +258,6 @@
       "category": "Import News"
     },
     {
-      "title": "Iron and Steel Industry in India, Features, 2026 Status, Challenges - Vajiram & Ravi",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVluVVQ2MTFnSVlwX2QybW12a1pWc1BveGJkV1N1TkJNamMyYnpiWUNSdEY3T2NVMS1MemV0SjQ0X2djeE1lZjlOVVZTOGo4b2NXeUUxWXhENUtBaWk2T3BZZ1VtTnpRZl9FUTc3LWNfZ1ZaN3ltVmdYMEpPejJKaTFB?oc=5",
-      "publisher": "Vajiram & Ravi",
-      "topic": "All Other Steel News",
-      "verification": "Headline only; underlying article not independently verified.",
-      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
-      "category": "All Other Steel News"
-    },
-    {
       "title": "Recycled Steel Market to Reach US$ 478.5 Billion by 2035 at 4.82% - openPR.com",
       "date": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWkZTbEQ4MEVzVWpmeWxTVmZfdnB3UGRlM2pMbU1Ic1AwTkdQOVFYckFpMmtHN0dLNjY4c3hmZTYzZE5QYUVGMHJVUHNmNTdJVEdTNDhEQlo3R1VwRW01VVA3VlJqODVncWV4dEx2YS1Xdnd0S3lMaGhFMlAzX29fZzh4REYyNHhaQXA3cGhta0ljUHUtUzh3OGxMOEk4UWNx?oc=5",
@@ -278,10 +278,30 @@
       "category": "Import News"
     },
     {
+      "title": "EU imposes anti-dumping duties on steel imported from Asia - Yahoo Finance",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVRCY1BTTmFVNlkyblFmdk5aYjZBemc5Z0tEVDJNazFKM0tMakRMYmlBckFGb3VYQlRUeHkwa3RkNWFqUXJKTlU3MUtKRVdaekR6aVd6UzU4MmlFN29SU0pVem9LcWF0MDZXVnkxTWdWMUs1MUhMYlpGaDhMZnJMT2pB?oc=5",
+      "publisher": "Yahoo Finance",
+      "topic": "Import News",
+      "verification": "Headline only; underlying article not independently verified.",
+      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
+      "category": "Import News"
+    },
+    {
       "title": "Britain imposes duties of up to 23.07% on steel from South Korea - Металлургпром",
       "date": "2026-11-21",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjRqS1dVdHZ4eW9mcjZ4d1JwanpBZUQwWnVaN2xMQ1NBYjdJRWFzRjluLUxpOGVJTmVSLU1BT0FfV2VvREtqOHBuaW1lVHVLOWxORXFWdVQyWHN3SVMzNXpGbGp3OVJrdUNpSk9XVFZIQmlwdzNfUEVSM2cySWdtYzlxWEZHNmNQMlVkeW1kc1A4NkN1YW9oLW16V1BBSjVGQVN6Nmt0d0w2ZTNwZm5hU1NzajPSAcYBQVVfeXFMTnhpZ3NCQmJNeGM3NF92dTYyRVBYSklfRlpfMkpxVTFrSld5ZTlqYXR2eHpSYlJwYUs2c0gtN2oyTlBDbzFsZFU1Sl9KLTloanR2RVJuMW5NWF9jdmV3REg3MnNvMWxNLVdkVmktVG1qWjVqMHFmVkZ6WXhibFFueFFqZW9YcEl4QzkyWDhQbkdPVWdyaVQ3WjBia21zZnFPNFdpNzR5ZkluOVdqblBnSFU4OEY5dEJLVHloQWU4cUtrdS1XZ1ZB?oc=5",
       "publisher": "Металлургпром",
+      "topic": "Import News",
+      "verification": "Headline only; underlying article not independently verified.",
+      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
+      "category": "Import News"
+    },
+    {
+      "title": "Are Chinese steel imports a threat to India’s hopes for industrial expansion? - Global Times",
+      "date": "2026-11-19",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qUFlneUdsRUlZR1hmVDdmWEZpcWF4MW5DX1R1TGRxdnhKM0FUZnVIdXgybWRsOURLODdEYkxYbXk0ZzVralE2enlRSWFFZ21CWDVHSkdFU2hkdFBtLTQtLWJB?oc=5",
+      "publisher": "Global Times",
       "topic": "Import News",
       "verification": "Headline only; underlying article not independently verified.",
       "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
@@ -306,6 +326,16 @@
       "verification": "Headline only; underlying article not independently verified.",
       "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
       "category": "All Other Steel News"
+    },
+    {
+      "title": "Steel import curbs by UK, Canada under WTO scrutiny - The Financial Express",
+      "date": "2026-11-18",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGpNd2JRYjFYdGpQdHk2cE1PVkxUZGNNaU9pa2NJT3hTQ3VMenZQWWViZW9UNXh5UTdTb2JZRHVuVVJ3MVc2VG0tQk9SRHBxcjJLblNuNTNJbENMYkxIb2dHRmM5bUpEZDlwZzNCUkxETWNWSTNQYVZiWHBjZ1RPNWgwZTVvQmRMdFQxcnBlSm5yeHR0cjNJMm5VcW9LS25YNmhVLWFLZHoxSkHSAbIBQVVfeXFMTWo2X1NtV3liZVRWb0ZqVHIzSldGclgtaWdFT24tUEI0T0tOR1NuLWJ0RVlPTjFEcXZqUV8wYUxqejhxRUVxRnhoSTFlRHE4ZV9MeUdPcE8ybzRXemRTMU1rNlZVeVc5S08zc0JFcXJpaVdSaUhaWXNpampJRVlpVVpUampZS1ZRc3RpcEtLOGM3SEZaS1lDRGk3dDA3aWMyLUF5OHA0OXpEMnExWGM0R2o5dw?oc=5",
+      "publisher": "The Financial Express",
+      "topic": "Import News",
+      "verification": "Headline only; underlying article not independently verified.",
+      "ranger_note": "Discovered through Google News RSS. The headline alone does not establish plate pricing, mill allocations, lead times or current availability.",
+      "category": "Import News"
     }
   ],
   "collection": {
@@ -346,7 +376,7 @@
       {
         "source": "Import News RSS",
         "status": "ok",
-        "items": 7
+        "items": 10
       },
       {
         "source": "All Other Steel News RSS",

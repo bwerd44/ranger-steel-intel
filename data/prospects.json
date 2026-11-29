@@ -1,57 +1,78 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T13:13:06.289034+00:00",
+  "updated_at": "2026-11-29T13:13:14.516955+00:00",
   "method": "Free public business directories, rotating geographic discovery and manufacturer websites. No paid API required. Purchasing history is unverified.",
   "checks": [
     {
-      "market": "Lafayette",
+      "market": "New Orleans",
       "status": "unavailable",
       "error": "TimeoutError"
     },
     {
-      "market": "Ponca City",
+      "market": "Springfield",
       "status": "unavailable",
       "error": "TimeoutError"
     },
     {
-      "market": "Little Rock web search",
+      "market": "Dallas-Fort Worth web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Shreveport web search",
+      "market": "Oklahoma City web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Amarillo web search",
+      "market": "Springfield web search",
+      "status": "ok",
+      "new": 1
+    },
+    {
+      "market": "Baton Rouge web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Tulsa web search",
+      "market": "Dallas-Fort Worth geographic directory",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Little Rock geographic directory",
+      "market": "Lafayette geographic directory",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Oklahoma City geographic directory",
-      "status": "ok",
-      "new": 0
-    },
-    {
-      "market": "Houston geographic directory",
+      "market": "Tulsa geographic directory",
       "status": "ok",
       "new": 0
     }
   ],
-  "website_reviews_this_run": 0,
-  "new_this_run": 0,
+  "website_reviews_this_run": 1,
+  "new_this_run": 1,
   "leads": [
+    {
+      "id": "55430dbd95a2fcaf",
+      "name": "Edwards Industrial",
+      "city": "Springfield",
+      "state": "MO",
+      "category": "Manufacturer website corroborates industrial capabilities",
+      "why": "Company homepage contains industrial manufacturing or fabrication language and a regional reference. Full-size plate buying is not confirmed.",
+      "website": "https://edwardsindustrial.com/",
+      "source_url": "https://edwardsindustrial.com/",
+      "discovered_from": "Company homepage with capability and regional reference",
+      "verified_plate_buyer": false,
+      "first_seen": "2026-11-29",
+      "qualification": {
+        "fit": "Unverified",
+        "score": 0,
+        "signals": [],
+        "checked_at": "2026-11-29T13:14:20.491731+00:00",
+        "evidence_url": "https://edwardsindustrial.com/",
+        "note": "No plate-related capabilities were identified in the accessible website text."
+      }
+    },
     {
       "id": "616d92bd764095c7",
       "name": "KC Metal Worx LLC Fabrication Shop",
