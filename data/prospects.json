@@ -1,56 +1,56 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:13:14.516955+00:00",
+  "updated_at": "2026-11-30T13:33:55.119397+00:00",
   "method": "Free public business directories, rotating geographic discovery and manufacturer websites. No paid API required. Purchasing history is unverified.",
   "checks": [
     {
-      "market": "New Orleans",
+      "market": "Amarillo",
       "status": "unavailable",
       "error": "TimeoutError"
     },
     {
-      "market": "Springfield",
+      "market": "Fort Smith",
       "status": "unavailable",
       "error": "TimeoutError"
     },
     {
-      "market": "Dallas-Fort Worth web search",
+      "market": "Kansas City web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Oklahoma City web search",
+      "market": "Lafayette web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Springfield web search",
-      "status": "ok",
-      "new": 1
-    },
-    {
-      "market": "Baton Rouge web search",
+      "market": "Houston web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Dallas-Fort Worth geographic directory",
+      "market": "Wichita web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Lafayette geographic directory",
+      "market": "Kansas City geographic directory",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Tulsa geographic directory",
+      "market": "Amarillo geographic directory",
+      "status": "ok",
+      "new": 0
+    },
+    {
+      "market": "Baton Rouge geographic directory",
       "status": "ok",
       "new": 0
     }
   ],
-  "website_reviews_this_run": 1,
-  "new_this_run": 1,
+  "website_reviews_this_run": 0,
+  "new_this_run": 0,
   "leads": [
     {
       "id": "55430dbd95a2fcaf",
