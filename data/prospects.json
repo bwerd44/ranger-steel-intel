@@ -1,40 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:33:55.119397+00:00",
+  "updated_at": "2026-12-04T13:33:33.011424+00:00",
   "method": "Free public business directories, rotating geographic discovery and manufacturer websites. No paid API required. Purchasing history is unverified.",
   "checks": [
     {
-      "market": "Amarillo",
+      "market": "Springfield",
       "status": "unavailable",
-      "error": "TimeoutError"
+      "error": "JSONDecodeError"
     },
     {
-      "market": "Fort Smith",
+      "market": "Lawton",
       "status": "unavailable",
-      "error": "TimeoutError"
+      "error": "JSONDecodeError"
     },
     {
-      "market": "Kansas City web search",
+      "market": "Amarillo web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Lafayette web search",
+      "market": "Tulsa web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Houston web search",
+      "market": "Little Rock web search",
       "status": "ok",
       "new": 0
     },
     {
-      "market": "Wichita web search",
-      "status": "ok",
-      "new": 0
-    },
-    {
-      "market": "Kansas City geographic directory",
+      "market": "Shreveport web search",
       "status": "ok",
       "new": 0
     },
@@ -45,6 +40,11 @@
     },
     {
       "market": "Baton Rouge geographic directory",
+      "status": "ok",
+      "new": 0
+    },
+    {
+      "market": "Kansas City geographic directory",
       "status": "ok",
       "new": 0
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:35:23.991438+00:00",
+  "updated_at": "2026-12-04T13:34:03.697827+00:00",
   "privacy": "Public sources only; no Ranger pricing, customer, allocation, RFQ or inventory records.",
   "plate_price_proxy": {
     "status": "observed",
@@ -11,7 +11,7 @@
     "change_3m_pct": 4.55,
     "change_6m_pct": 7.1,
     "observation_count": 106,
-    "retrieved_at": "2026-11-30T13:35:23.991438+00:00"
+    "retrieved_at": "2026-12-04T13:34:03.697827+00:00"
   },
   "plate_imports": {
     "status": "not_machine_verified",
